@@ -1,0 +1,4 @@
+# dsh-tps-accurate：只插入本插件入口，不改动任何官方插件。
+- insert:
+    - id: dsh-tps-accurate
+      name: 'dsh-tps-accurate'

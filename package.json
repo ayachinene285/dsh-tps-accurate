@@ -1,0 +1,43 @@
+{
+  "name": "dsh-tps-accurate",
+  "version": "0.2.1",
+  "description": "把 DSH 的 TPS 改成按真实 token 流计算（跳过息屏/挂起/重试空档），并在输入框下方加一个「近 5 步」的近期速度。Recalculates DSH TPS from actual token-stream intervals and adds a rolling last-5-steps speed pill.",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "license": "MIT",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "tps",
+    "tokens-per-second",
+    "stats"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": []
+    }
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ayachinene285/dsh-tps-accurate.git"
+  },
+  "homepage": "https://github.com/ayachinene285/dsh-tps-accurate#readme",
+  "bugs": {
+    "url": "https://github.com/ayachinene285/dsh-tps-accurate/issues"
+  }
+}
